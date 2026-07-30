@@ -15,7 +15,7 @@ services:
     #             condition: service_started
 
     riven:
-        image: spoked/riven:latest
+        image: spoked/riven-py:latest
         container_name: riven
         restart: unless-stopped
         ports:

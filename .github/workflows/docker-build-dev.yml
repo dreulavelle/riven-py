@@ -45,8 +45,8 @@ jobs:
       uses: docker/metadata-action@v5
       with:
         images: |
-          ghcr.io/rivenmedia/riven
-          docker.io/spoked/riven
+          ghcr.io/dreulavelle/riven-py
+          docker.io/spoked/riven-py
         flavor: |
           latest=auto
         tags: |

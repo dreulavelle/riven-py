@@ -1,17 +1,17 @@
 <div align="center">
-  <a href="https://github.com/rivenmedia/riven">
+  <a href="https://github.com/dreulavelle/riven-py">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rivenmedia/riven/main/assets/riven-light.png">
-      <img alt="riven" src="https://raw.githubusercontent.com/rivenmedia/riven/main/assets/riven-dark.png">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dreulavelle/riven-py/main/assets/riven-light.png">
+      <img alt="riven" src="https://raw.githubusercontent.com/dreulavelle/riven-py/main/assets/riven-dark.png">
     </picture>
   </a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/rivenmedia/riven/stargazers"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/rivenmedia/riven"></a>
-  <a href="https://github.com/rivenmedia/riven/issues"><img alt="Issues" src="https://img.shields.io/github/issues/rivenmedia/riven" /></a>
-  <a href="https://github.com/rivenmedia/riven/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/rivenmedia/riven"></a>
-  <a href="https://github.com/rivenmedia/riven/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/rivenmedia/riven" /></a>
+  <a href="https://github.com/dreulavelle/riven-py/stargazers"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/dreulavelle/riven-py"></a>
+  <a href="https://github.com/dreulavelle/riven-py/issues"><img alt="Issues" src="https://img.shields.io/github/issues/dreulavelle/riven-py" /></a>
+  <a href="https://github.com/dreulavelle/riven-py/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/dreulavelle/riven-py"></a>
+  <a href="https://github.com/dreulavelle/riven-py/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/dreulavelle/riven-py" /></a>
   <a href="https://discord.riven.tv"><img alt="Discord" src="https://img.shields.io/badge/Join%20discord-8A2BE2" /></a>
 </div>
 
@@ -32,7 +32,7 @@ and more to come!
 
 Check out out [Project Board](https://github.com/users/dreulavelle/projects/2) to stay informed!
 
-Please add feature requests and issues over on our [Issue Tracker](https://github.com/rivenmedia/riven/issues) or join our [Discord](https://discord.riven.tv) to chat with us!
+Please add feature requests and issues over on our [Issue Tracker](https://github.com/dreulavelle/riven-py/issues) or join our [Discord](https://discord.riven.tv) to chat with us!
 
 We are constantly adding features and improvements as we go along and squashing bugs as they arise.
 
@@ -335,12 +335,12 @@ The range format (e.g., `e01-05` or `E1-5`) is automatically applied based on yo
 We welcome contributions from the community! For development setup, dependency management, coding standards, and how to run tests, please see the Contributing Guide.
 
 - Contributing Guide: [CONTRIBUTING.md](./CONTRIBUTING.md)
-- Issues: https://github.com/rivenmedia/riven/issues
+- Issues: https://github.com/dreulavelle/riven-py/issues
 - Discord: https://discord.riven.tv
 
 Commits should follow the [conventional-commits](https://www.conventionalcommits.org/) specification.
-<a href="https://github.com/rivenmedia/riven/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=rivenmedia/riven" />
+<a href="https://github.com/dreulavelle/riven-py/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=dreulavelle/riven-py" />
 </a>
 
 ---

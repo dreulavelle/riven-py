@@ -24,7 +24,7 @@ RUN --mount=type=cache,target=/root/.cache/uv \
 FROM python:3.13-alpine
 LABEL name="Riven" \
       description="Riven Media Server" \
-      url="https://github.com/rivenmedia/riven"
+      url="https://github.com/dreulavelle/riven-py"
 
 # Install only runtime dependencies
 RUN apk add --no-cache curl libcurl shadow unzip ffmpeg libpq fuse3 libcap libcap-utils postgresql17-client
